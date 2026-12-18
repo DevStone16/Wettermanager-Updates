@@ -3,12 +3,12 @@
     <channel>
         <title>Wettermanager</title>
         <item>
-            <title>1.0.3</title>
-            <pubDate>Sun, 19 Jul 2026 14:56:41 +0200</pubDate>
-            <sparkle:version>26</sparkle:version>
-            <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+            <title>2.0</title>
+            <pubDate>Fri, 18 Dec 2026 07:51:58 +0100</pubDate>
+            <sparkle:version>27</sparkle:version>
+            <sparkle:shortVersionString>2.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
-            <enclosure url="https://DevStone16.github.io/Wettermanager-Updates/Wettermanager.zip" length="4353798" type="application/octet-stream" sparkle:edSignature="3nSqMjZZyuAwN/P6lsG5kRkRGuOu3T6HxeozqnPnDbOmEnp2Fq0Rxnn4PxfGGAI3moLSICrgaZHr8I+mWj0BAw=="/>
+            <enclosure url="https://DevStone16.github.io/Wettermanager-Updates/Wettermanager.zip" length="4349346" type="application/octet-stream" sparkle:edSignature="OgE35EDkFGXMAso6O6d0kCqDXpgRhK87GFZ7iaBqhvryvQTFXmKMvpNy05iUvl7FxbMAfj0j67Y+jxi5r2bfBA=="/>
         </item>
     </channel>
 </rss>
